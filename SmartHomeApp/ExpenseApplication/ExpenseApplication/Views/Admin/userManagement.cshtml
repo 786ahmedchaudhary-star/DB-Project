@@ -1,0 +1,42 @@
+﻿<script src="~/lib/jquery/dist/jquery.js"></script>
+<script src="~/js/master.js"></script>
+
+
+@model List<UserListViewModel>
+
+
+@{
+    var expenseApprove = TempData["UpdateAndEdit"]?.ToString();
+}
+
+
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+
+<button class="btn btn-light border mb-2" onclick="location.href='@Url.Action("Index", "Home")'">Back</button>
+
+
+<div class="mt-4 mb-4 d-flex justify-content-center">
+    <h3>All Users</h3>
+</div>
+
+<table class="table table-bordered">
+    <thead class="table-light">
+        <tr>
+           
+            <th>Email</th>
+           
+            
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var users in Model)
+        {
+            <tr>
+              
+                <td>@users.email</td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,457 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\views\\admin\\adddevice.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\views\\admin\\adddevice.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\repository\\accountantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\repository\\accountantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\repository\\adminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\repository\\adminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\views\\employee\\listuserdeviceroom.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\views\\employee\\listuserdeviceroom.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\views\\employee\\listdevice.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\views\\employee\\listdevice.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\views\\employee\\listroom.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\views\\employee\\listroom.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\views\\employee\\removedevicelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\views\\employee\\removedevicelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\views\\employee\\getdevicelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\views\\employee\\getdevicelist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\views\\employee\\devicescheduling.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\views\\employee\\devicescheduling.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\repository\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\repository\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\repository\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\repository\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\repository\\iadminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\repository\\iadminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\repository\\iaccountantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\repository\\iaccountantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\views\\admin\\usermanagement.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\views\\admin\\usermanagement.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\models\\userlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\models\\userlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\models\\devicescheduleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\models\\devicescheduleviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\views\\admin\\roommanagement.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\views\\admin\\roommanagement.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\views\\admin\\addroom.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\views\\admin\\addroom.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\views\\manager\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\views\\manager\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\views\\admin\\expensestatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\views\\admin\\expensestatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\views\\admin\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\views\\admin\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\views\\admin\\viewlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\views\\admin\\viewlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|c:\\users\\hp\\desktop\\db project final\\smarthomeapp\\expenseapplication\\expenseapplication\\models\\devicelistmodelview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1478C7F4-5650-4088-96EF-9FFF465DEE19}|ExpenseApplication\\ExpenseApplication.csproj|solutionrelative:expenseapplication\\models\\devicelistmodelview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "ExpenseApplication\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "ExpenseApplication\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAIA3wA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T12:39:31.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ExpenseApplication\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ExpenseApplication\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACAAAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T17:22:28.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "ExpenseApplication\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "ExpenseApplication\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAqwJoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T21:53:21.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Repository\\AdminRepository.cs",
+              "RelativeDocumentMoniker": "ExpenseApplication\\Repository\\AdminRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Repository\\AdminRepository.cs",
+              "RelativeToolTip": "ExpenseApplication\\Repository\\AdminRepository.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAmwJsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T16:09:16.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountantRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Repository\\AccountantRepository.cs",
+              "RelativeDocumentMoniker": "ExpenseApplication\\Repository\\AccountantRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Repository\\AccountantRepository.cs",
+              "RelativeToolTip": "ExpenseApplication\\Repository\\AccountantRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T21:25:01.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "addDevice.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Admin\\addDevice.cshtml",
+              "RelativeDocumentMoniker": "ExpenseApplication\\Views\\Admin\\addDevice.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Admin\\addDevice.cshtml",
+              "RelativeToolTip": "ExpenseApplication\\Views\\Admin\\addDevice.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T17:48:54.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DeviceScheduling.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Employee\\DeviceScheduling.cshtml",
+              "RelativeDocumentMoniker": "ExpenseApplication\\Views\\Employee\\DeviceScheduling.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Employee\\DeviceScheduling.cshtml",
+              "RelativeToolTip": "ExpenseApplication\\Views\\Employee\\DeviceScheduling.cshtml",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAAAEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T22:10:36.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ListRoom.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Employee\\ListRoom.cshtml",
+              "RelativeDocumentMoniker": "ExpenseApplication\\Views\\Employee\\ListRoom.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Employee\\ListRoom.cshtml",
+              "RelativeToolTip": "ExpenseApplication\\Views\\Employee\\ListRoom.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T18:09:56.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GetDeviceList.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Employee\\GetDeviceList.cshtml",
+              "RelativeDocumentMoniker": "ExpenseApplication\\Views\\Employee\\GetDeviceList.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Employee\\GetDeviceList.cshtml",
+              "RelativeToolTip": "ExpenseApplication\\Views\\Employee\\GetDeviceList.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T22:10:18.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ListDevice.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Employee\\ListDevice.cshtml",
+              "RelativeDocumentMoniker": "ExpenseApplication\\Views\\Employee\\ListDevice.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Employee\\ListDevice.cshtml",
+              "RelativeToolTip": "ExpenseApplication\\Views\\Employee\\ListDevice.cshtml",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T22:10:49.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\appsettings.json",
+              "RelativeDocumentMoniker": "ExpenseApplication\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\appsettings.json",
+              "RelativeToolTip": "ExpenseApplication\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-12T04:53:04.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ListUserDeviceRoom.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Employee\\ListUserDeviceRoom.cshtml",
+              "RelativeDocumentMoniker": "ExpenseApplication\\Views\\Employee\\ListUserDeviceRoom.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Employee\\ListUserDeviceRoom.cshtml",
+              "RelativeToolTip": "ExpenseApplication\\Views\\Employee\\ListUserDeviceRoom.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T22:11:28.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RemoveDeviceList.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Employee\\RemoveDeviceList.cshtml",
+              "RelativeDocumentMoniker": "ExpenseApplication\\Views\\Employee\\RemoveDeviceList.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Employee\\RemoveDeviceList.cshtml",
+              "RelativeToolTip": "ExpenseApplication\\Views\\Employee\\RemoveDeviceList.cshtml",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T22:11:37.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Repository\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "ExpenseApplication\\Repository\\IEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Repository\\IEmployeeRepository.cs",
+              "RelativeToolTip": "ExpenseApplication\\Repository\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T21:52:46.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IAdminRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Repository\\IAdminRepository.cs",
+              "RelativeDocumentMoniker": "ExpenseApplication\\Repository\\IAdminRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Repository\\IAdminRepository.cs",
+              "RelativeToolTip": "ExpenseApplication\\Repository\\IAdminRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T12:42:03.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Repository\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "ExpenseApplication\\Repository\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Repository\\EmployeeRepository.cs",
+              "RelativeToolTip": "ExpenseApplication\\Repository\\EmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T17:30:18.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IAccountantRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Repository\\IAccountantRepository.cs",
+              "RelativeDocumentMoniker": "ExpenseApplication\\Repository\\IAccountantRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Repository\\IAccountantRepository.cs",
+              "RelativeToolTip": "ExpenseApplication\\Repository\\IAccountantRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T21:24:55.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "userManagement.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Admin\\userManagement.cshtml",
+              "RelativeDocumentMoniker": "ExpenseApplication\\Views\\Admin\\userManagement.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Admin\\userManagement.cshtml",
+              "RelativeToolTip": "ExpenseApplication\\Views\\Admin\\userManagement.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T20:22:46.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UserListViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Models\\UserListViewModel.cs",
+              "RelativeDocumentMoniker": "ExpenseApplication\\Models\\UserListViewModel.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Models\\UserListViewModel.cs",
+              "RelativeToolTip": "ExpenseApplication\\Models\\UserListViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:26:40.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DeviceScheduleViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Models\\DeviceScheduleViewModel.cs",
+              "RelativeDocumentMoniker": "ExpenseApplication\\Models\\DeviceScheduleViewModel.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Models\\DeviceScheduleViewModel.cs",
+              "RelativeToolTip": "ExpenseApplication\\Models\\DeviceScheduleViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T20:33:25.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "roomManagement.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Admin\\roomManagement.cshtml",
+              "RelativeDocumentMoniker": "ExpenseApplication\\Views\\Admin\\roomManagement.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Admin\\roomManagement.cshtml",
+              "RelativeToolTip": "ExpenseApplication\\Views\\Admin\\roomManagement.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T18:09:20.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "addRoom.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Admin\\addRoom.cshtml",
+              "RelativeDocumentMoniker": "ExpenseApplication\\Views\\Admin\\addRoom.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Admin\\addRoom.cshtml",
+              "RelativeToolTip": "ExpenseApplication\\Views\\Admin\\addRoom.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T18:23:40.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Manager\\Index.cshtml",
+              "RelativeDocumentMoniker": "ExpenseApplication\\Views\\Manager\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Manager\\Index.cshtml",
+              "RelativeToolTip": "ExpenseApplication\\Views\\Manager\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T18:06:43.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ExpenseStatus.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Admin\\ExpenseStatus.cshtml",
+              "RelativeDocumentMoniker": "ExpenseApplication\\Views\\Admin\\ExpenseStatus.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Admin\\ExpenseStatus.cshtml",
+              "RelativeToolTip": "ExpenseApplication\\Views\\Admin\\ExpenseStatus.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T17:57:03.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SignUp.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Admin\\SignUp.cshtml",
+              "RelativeDocumentMoniker": "ExpenseApplication\\Views\\Admin\\SignUp.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Admin\\SignUp.cshtml",
+              "RelativeToolTip": "ExpenseApplication\\Views\\Admin\\SignUp.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAADwvzsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T17:49:22.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ViewList.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Admin\\ViewList.cshtml",
+              "RelativeDocumentMoniker": "ExpenseApplication\\Views\\Admin\\ViewList.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Views\\Admin\\ViewList.cshtml",
+              "RelativeToolTip": "ExpenseApplication\\Views\\Admin\\ViewList.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-11T17:48:21.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "deviceListModelView.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Models\\deviceListModelView.cs",
+              "RelativeDocumentMoniker": "ExpenseApplication\\Models\\deviceListModelView.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\DB Project Final\\SmartHomeApp\\ExpenseApplication\\ExpenseApplication\\Models\\deviceListModelView.cs",
+              "RelativeToolTip": "ExpenseApplication\\Models\\deviceListModelView.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T17:27:30.073Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

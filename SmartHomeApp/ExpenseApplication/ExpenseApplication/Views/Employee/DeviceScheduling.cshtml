@@ -1,0 +1,79 @@
+﻿<script src="~/lib/jquery/dist/jquery.js"></script>
+<script src="~/js/master.js"></script>
+
+
+@model List<RoomDeviceListModelView>
+
+
+@{
+    var expenseApprove = TempData["UpdateAndEdit"]?.ToString();
+}
+
+
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+
+<button class="btn btn-light border mb-2" onclick="location.href='@Url.Action("Index","Home")'">Back</button>
+
+<div class="mt-4 mb-4 d-flex justify-content-center">
+    <h3 >All Devices and Rooms Connected With Current Status</h3>
+</div>
+
+<table class="table table-bordered">
+    <thead class="table-light">
+        <tr>
+            <th>Room Name</th>
+            <th>Device Name</th>
+            <th>Schedule Device Timing</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var roomDevice in Model)
+        {
+            <tr>
+                <td>@roomDevice.r_name</td>
+                <td>@roomDevice.d_name</td>
+                <td>
+                    <form asp-controller="Employee" asp-action="DeviceScheduling" method="post">
+                        <input type="hidden" name="r_d_pk" value="@roomDevice.r_d_pk" />
+
+                        <div class="mb-3">
+                            <label for="start_time" class="form-label">Start Time</label>
+                            <input type="datetime-local" class="form-control" id="start_time" name="start_time" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="end_time" class="form-label">End Time</label>
+                            <input type="datetime-local" class="form-control" id="end_time" name="end_time" />
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Save</button>
+                    </form>
+
+
+
+
+
+
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+
+ 
+<div class="bg-light">
+    @if (Model.Count == 0)
+    {
+        <p class="p-2">No records Found</p>
+    }
+</div>
+
+
+<script>
+    setTimeout(function () {
+        $("#successNotification").fadeOut();
+    }, 1000);
+</script>

@@ -1,0 +1,157 @@
+﻿<script src="~/lib/jquery/dist/jquery.js"></script>
+<script src="~/js/master.js"></script>
+
+@model EmployeeExpenseFormModelView
+@{
+    var expenseAdded = TempData["ExpenseAdded"]?.ToString();
+    var expenseError = TempData["ExpenseError"]?.ToString();
+}
+
+<button class="btn btn-light border mb-2" onclick="location.href='@Url.Action("Index", "Home")'">Back</button>
+
+<div class="mt-4 mb-4 d-flex justify-content-center">
+    <h3>Expense Form</h3>
+</div>
+
+<form asp-action="SubmitForm" asp-controller="Employee">
+    <table id="expenseTable" class="table table-bordered">
+        <thead>
+            <tr class="table-light">
+                <th>Expense Type</th>
+                <th>Amount</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody >
+
+            
+                <tr class="expenseRow" id="expenseRow">
+                    <div class="alert alert-warning" style="width:27%">
+                        <span>Please enter Expense Type with 20 charaters</span><br />
+                        <span>Please enter Amount between 1 to 5000</span>
+                    </div>
+                <input type="hidden" name="expensesJson" id="expensesJson" />
+                    <td><input type="text" name="ExpenseType" class="form-control" required maxlength="20"/></td>
+                    <td><input type="text" name="Amount" class="form-control " required onblur="calculateTotalAmount()" maxlength="4"/></td>
+                    <td><button type="button" class="btn btn-primary" onclick="removeRow(this)">Remove Expense</button></td>
+                </tr>
+        </tbody>
+    </table>
+
+    <button type="button" class="btn btn-primary" onclick="addRow()">Add Expense</button>
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th></th>
+                <th></th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td style="width:30%">
+                    <select class="form-select" id="CurrencySign" name="CurrencySign" asp-for="@Model.CurrencySign" required>
+                        <option value="TL" selected>TL</option>
+                        <option value="EUR">EUR</option>
+                        <option value="USD">USD</option>
+                        <option value="PKR">PKR</option>
+                        <option value="INR">INR</option>
+                    </select>
+                </td>
+
+                <td style="width:30%">
+                    <input type="number" name="totalAmount" class="form-control totalAmount" readonly />
+                </td>
+                <td style="width:22%"></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div style="padding-left:91%">
+        <button type="submit" class="btn btn-primary submitButton" id="submitButton" disabled>Submit Form</button>
+    </div>
+</form>
+
+@if (!string.IsNullOrEmpty(expenseAdded))
+{
+    <div id="successNotification" class="alert alert-success mt-3">
+        @expenseAdded
+    </div>
+
+}
+
+@if (!string.IsNullOrEmpty(expenseError))
+{
+    <div id="rejectNotification" class="alert alert-danger mt-3">
+        @expenseError
+    </div>
+
+}
+
+<script>
+    function addRow() {
+        // the new row added should have to be clean input and be displayed in table row format
+        var table = document.getElementById("expenseTable");
+        var clonedRow = document.getElementById("expenseRow").cloneNode(true);
+        clonedRow.querySelectorAll('input').forEach(function (input) {
+            input.value = '';
+        });
+        clonedRow.style.display = "table-row";
+        table.querySelector("tbody").appendChild(clonedRow);
+    }
+
+    function removeRow(button) {
+        var row = button.parentNode.parentNode;
+        //atleast 1 node should remain
+        if (row.parentNode.children.length > 1) {
+            row.parentNode.removeChild(row);
+        }
+
+        // update the total calculation if the row is removed
+        calculateTotalAmount();
+    }
+
+    function calculateTotalAmount() {
+        var totalAmount = 0;
+        $(".expenseRow").each(function () {
+            var amountInput = $(this).find('input[name="Amount"]');
+            var amount = parseFloat(amountInput.val()) || 0;
+            if (amount < 1 || amount > 5000 || amount.toString().length > 4) {
+                $("#submitButton").attr("disabled", true);
+                return false; // Prevent form submission
+               
+            } else {
+                totalAmount += amount;
+                $("#submitButton").attr("disabled", false);
+            }
+               
+        });
+        $("input[name='totalAmount']").val(totalAmount);
+    }
+
+    //send the data for list of expenses to the controller
+    //beacuse id's are unique so we will use class identification
+    $("form").submit(function () {
+        var expensesList = [];
+        var allFieldsFilled = true;
+        $(".expenseRow").each(function () {
+            var expenseType = $(this).find('input[name="ExpenseType"]').val();
+            var amount = $(this).find('input[name="Amount"]').val();
+
+            expensesList.push({ ExpenseType: expenseType, Amount: amount });
+        });
+
+        $("#expensesJson").val(JSON.stringify(expensesList));
+
+        return true;
+    });
+
+    setTimeout(function () {
+        $("#successNotification").fadeOut();
+    }, 1000);
+
+    setTimeout(function () {
+        $("#rejectNotification").fadeOut();
+    }, 1000);
+</script>

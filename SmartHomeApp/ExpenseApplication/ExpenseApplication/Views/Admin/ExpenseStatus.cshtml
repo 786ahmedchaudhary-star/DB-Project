@@ -1,0 +1,34 @@
+﻿@model List<ReportListViewModel>
+<head>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<button class="btn btn-light border mb-2" onclick="location.href='@Url.Action("Index","Home")'">Back</button>
+
+<div class="mt-4 mb-4 d-flex justify-content-center">
+    <h3>Expense Status</h3>
+</div>
+
+<canvas id="myPieChart" width="500" height="500"></canvas>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        var ctx = document.getElementById("myPieChart").getContext("2d");
+
+        var myPieChart = new Chart(ctx, {
+            type: 'pie',
+            data: {
+                labels: ["Pending", "Approved", "Rejected", "Paid"],
+                datasets: [{
+                    label: 'Expense Status',
+                    data: @Html.Raw(Json.Serialize(Model.Select(e => e.RowCount))),
+                    backgroundColor: ["#003f5c", "#7a5195", "#ef5675", "#ffa600"],
+                }]
+            },
+            options: {
+                responsive: false
+            }
+        });
+    });
+</script>
+

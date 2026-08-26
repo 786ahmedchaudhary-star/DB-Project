@@ -1,0 +1,67 @@
+﻿<script src="~/lib/jquery/dist/jquery.js"></script>
+<script src="~/js/master.js"></script>
+
+
+@model List<GetAddDeviceListViewModel>
+
+
+@{
+    var expenseApprove = TempData["UpdateAndEdit"]?.ToString();
+}
+
+
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+
+<button class="btn btn-light border mb-2" onclick="location.href='@Url.Action("Index","Home")'">Back</button>
+
+<div class="mt-4 mb-4 d-flex justify-content-center">
+    <h3 >Add Device to Rooms</h3>
+</div>
+
+<table class="table table-bordered">
+    <thead class="table-light">
+        <tr>
+            <th>Room Name</th>
+            <th>Device Name</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var roomDevice in Model)
+        {
+            <tr>
+                <td>@roomDevice.r_name</td>
+                <td>@roomDevice.d_name</td>
+                <td style="display:flex; justify-content:center">
+                    
+                
+                    <form asp-controller="Employee" asp-action="AddDevice" method="post">
+                        <input type="hidden" name="r_id" value="@roomDevice.r_id" />
+                        <input type="hidden" name="d_id" value="@roomDevice.d_id" />
+                        <button type="submit" class="btn btn-primary">+</button>
+                    </form>
+                
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+
+ 
+<div class="bg-light">
+    @if (Model.Count == 0)
+    {
+        <p class="p-2">No records Found</p>
+    }
+</div>
+
+
+
+<script>
+    setTimeout(function () {
+        $("#successNotification").fadeOut();
+    }, 1000);
+</script>

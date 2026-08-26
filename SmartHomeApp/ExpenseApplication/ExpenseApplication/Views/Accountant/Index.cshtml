@@ -1,0 +1,74 @@
+﻿@model List<RoomListModelView>
+
+@{
+    var expenseApprove = TempData["PayExpense"]?.ToString();
+}
+
+
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+
+<button class="btn btn-light border mb-2" onclick="location.href='@Url.Action("Index","Home")'">Back</button>
+
+<div class="mt-4 mb-4 d-flex justify-content-center"">
+    <h3 >Expenses To be Paid</h3>
+</div>
+
+<div class="mb-4" style="flex-direction: row; display: flex; align-items: center;width:100%">
+    <form asp-controller="Accountant" asp-action="Index">
+        <div class="input-group mb-2">
+            <div class="form-outline">
+                <input type="text" id="querySearch" name="querySearch" placeholder="Search" class="form-control" value="@TempData["QuerySearch"]" />
+            </div>
+            <button type="submit" class="btn btn-primary border"><i class="fas fa-search"></i></button>
+        </div>
+    </form>
+    <button class="btn btn-light border mb-2" onclick="location.href='@Url.Action("Index")'"><i class="fas fa-times"></i></button>
+</div>
+
+
+@if (!string.IsNullOrEmpty(expenseApprove))
+{
+    <div id="successNotification" class="alert alert-success">
+        @expenseApprove
+    </div>
+}
+
+<table class="table table-bordered">
+    <thead class="table-light">
+        <tr>
+            <th>Room ID</th>
+            <th>Room Name</th>
+            <th>Add</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var room in Model)
+        {
+            <tr>
+                <td>@room.r_id</td>
+                <td>@room.r_name</td>
+
+                <td>
+                    <button class="btn btn-success btn-sm">
+                        +
+                    </button>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+    <div class="bg-light">
+        @if(Model.Count == 0)
+        {
+            <p class="p-2">No records Found</p>
+        }
+    </div>
+
+<script>
+    setTimeout(function () {
+        $("#successNotification").fadeOut();
+    }, 1000);
+</script>

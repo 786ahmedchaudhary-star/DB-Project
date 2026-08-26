@@ -1,0 +1,63 @@
+﻿<script src="~/lib/jquery/dist/jquery.js"></script>
+<script src="~/js/master.js"></script>
+
+
+@model List<deviceListModelView>
+
+
+@{
+    var expenseApprove = TempData["UpdateAndEdit"]?.ToString();
+}
+
+
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+
+<button class="btn btn-light border mb-2" onclick="location.href='@Url.Action("Index","Home")'">Back</button>
+
+<div class="mt-4 mb-4 d-flex justify-content-center">
+    <h3 >All Devices</h3>
+</div>
+
+<table class="table table-bordered">
+    <thead class="table-light">
+        <tr>
+            <th>Device ID</th>
+            <th>Device Name</th>
+            <th>Device Type</th>
+            <th>Base Energy Rate</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var device in Model)
+        {
+            <tr>
+                <td>@device.d_id</td>
+                <td>@device.d_name</td>
+                <td>@device.d_type</td>
+                <td>@device.base_energy_rate</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+
+
+
+
+ 
+<div class="bg-light">
+    @if (Model.Count == 0)
+    {
+        <p class="p-2">No records Found</p>
+    }
+</div>
+
+
+
+<script>
+    setTimeout(function () {
+        $("#successNotification").fadeOut();
+    }, 1000);
+</script>

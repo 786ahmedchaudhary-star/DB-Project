@@ -1,0 +1,33 @@
+﻿@model List<ExpenseHistoryModelView>
+
+<button class="btn btn-light border mb-2" onclick="location.href='@Url.Action("Index","Admin")'">Back</button>
+
+<div class="mt-4 mb-4 d-flex justify-content-center">
+    <h3>Expense History</h3>
+</div>
+
+<table class="table table-bordered ">
+    <thead>
+        <tr class="table-light">
+            <th>Exmployee Id</th>
+            <th>Full Name</th>
+            <th>Expense Type</th>
+            <th>History Description</th>
+        </tr>
+    </thead>
+    <tbody>
+
+        @foreach (var admin in @Model)
+        {
+            <tr>
+                <td>@admin.EmployeeId</td>
+                <td>@admin.FullName</td>
+                <td>@admin.ExpenseType</td>
+                <td>@admin.HistoryDescription</td>
+            </tr>
+        }
+
+
+    </tbody>
+</table>
+

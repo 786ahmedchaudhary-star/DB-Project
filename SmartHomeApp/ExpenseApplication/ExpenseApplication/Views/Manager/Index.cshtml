@@ -1,0 +1,163 @@
+﻿@model List<ManagerExpenseList>
+
+@{
+    var expenseApprove = TempData["ExpenseApprove"]?.ToString();
+    var expenseReject = TempData["ExpenseReject"]?.ToString();
+}
+     
+
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+
+<button class="btn btn-light border mb-2" onclick="location.href='@Url.Action("Index","Home")'">Back</button>
+<div class="mt-4 mb-4 d-flex justify-content-center"">
+    <h3 >Expenses Awaiting Approval</h3>
+</div>
+
+<div class="mb-4" style="flex-direction: row; display: flex; align-items: center;width:100%">
+    <form asp-controller="Manager" asp-action="Index">
+        <div class="input-group mb-2">
+            <div class="form-outline">
+                <input type="text" id="querySearch" name="querySearch" placeholder="Search" class="form-control" value="@TempData["QuerySearch"]" />
+            </div>
+            <button type="submit" class="btn btn-primary border"><i class="fas fa-search"></i></button>
+        </div>
+    </form>
+    <button class="btn btn-light border mb-2" onclick="location.href='@Url.Action("Index")'"><i class="fas fa-times"></i></button>
+</div>
+
+@if (!string.IsNullOrEmpty(expenseApprove))
+{
+    <div id="successNotification" class="alert alert-success">
+        @expenseApprove
+    </div>
+}
+
+@if (!string.IsNullOrEmpty(expenseReject))
+{
+    <div id="rejectNotification" class="alert alert-success">
+        @expenseReject
+    </div>
+}
+
+  <table class="table table-bordered ">
+    <thead>
+      <tr class="table-light">
+        <th>Form Id</th>
+        <th>Employee Name</th>
+        <th>Expense Type</th>
+        <th>Currency Sign</th>
+        <th>Amount</th>
+        <th>Bill Date</th>
+        <th>Status</th>
+        <th>Approve</th>
+        <th>Reject</th>
+      </tr>
+    </thead>
+    <tbody>
+            @foreach (var group in Model.GroupBy(form => form.FormId))
+            {
+                var firstForm = group.First(); // Assuming FormId is the same for all rows in the group
+                <tr>
+                    <td>@firstForm.FormId</td>
+                    <td>@firstForm.FullName</td>
+                  
+                    <td>
+                        @foreach (var form in group)
+                        {
+                            //nextline so that separate rows are made
+                            @form.ExpenseType
+                            <br/>
+                        }
+                    </td>
+                    <td>
+                        @foreach (var form in group)
+                        {
+                            @form.CurrencySign
+                            <br/>
+                        }
+                    </td>
+                    <td>
+                        @foreach (var form in group)
+                        {
+                            @form.Amount
+                            <br/>
+                        }
+                    </td>
+                    <td>
+                        @foreach (var form in group)
+                        {
+                            @form.BillDate.ToString("MM-dd-yyyy")
+                            <br/>
+                        }
+                    </td>
+                     <td>
+                        @foreach (var form in group)
+                        {
+                            @if(form.FormStatusId == 1)
+                            {
+                             <span>Pending</span>
+                             <br/>
+                            }
+                        }
+                    </td>
+                    <td>
+                             <form method="post"  action="@Url.Action("AcceptExpense", "Manager",new{employeeExpenseFormId = @firstForm.FormId})">
+                                @* @Html.Hidden("expenseId", @firstForm.ExpenseId) *@
+                                @foreach (var form in group)
+                                {
+                                    @Html.Hidden("expenseId", form.ExpenseId)
+                                }
+                                <button type="submit" class="btn btn-primary">Approve</button>
+                            </form>         
+                    </td>
+
+                     <td>
+                          <form method="post" action="@Url.Action("RejectExpense", "Manager",new{employeeExpenseFormId = @firstForm.FormId})">
+                              @* @Html.Hidden("expenseId", @firstForm.ExpenseId) *@
+                                @foreach (var form in group)
+                                {
+                                    @Html.Hidden("expenseId", form.ExpenseId)
+                                }
+                            <input type="text" id="reason" class="reason" name="reason" value="" required onchange="checkInput()" maxlength="20" />
+                            <button type="submit" id="reject" class="btn btn-primary reject">Reject</button>
+                         </form>     
+                    </td>
+                    
+                </tr>
+            }
+    </tbody>
+  </table>
+
+    <div class="bg-light">
+        @if (Model.Count == 0)
+        {
+            <p class="p-2">No records Found</p>
+        }
+    </div>
+
+
+<script>
+ 
+    function checkInput() {
+        var reasonInput = document.getElementById("reason");
+        var rejectButton = document.getElementById("reject");
+
+        if (reasonInput.value.trim() !== "") {
+               
+            rejectButton.disabled = false;
+        } else {
+            rejectButton.disabled = true;
+        }
+    }
+    setTimeout(function () {
+        $("#successNotification").fadeOut();
+    }, 1000);
+
+    setTimeout(function () {
+        $("#rejectNotification").fadeOut();
+    }, 1000);
+
+
+</script>

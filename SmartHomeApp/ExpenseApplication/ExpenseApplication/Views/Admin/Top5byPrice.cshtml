@@ -1,0 +1,51 @@
+﻿@model List<ReportListViewModel>
+<head>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+
+<button class="btn btn-light border mb-2" onclick="location.href='@Url.Action("Index","Home")'">Back</button>
+
+<div class="mt-4 mb-4 d-flex justify-content-center">
+    <h3>Top 5 Expenses By Price</h3>
+</div>
+
+
+<form id="currencyForm" action="@Url.Action("Top5byPrice", "Admin")">
+    <select class="form-select w-25" style="margin-left: 2.5%;margin-bottom: 2.5%;" id="currencySign" name="currencySign" onchange="submitCurrencySign()">
+        <option hidden>Select Currency Sign</option>
+        <option value="TL">TL</option>
+        <option value="EUR">EUR</option>
+        <option value="USD">USD</option>
+        <option value="PKR">PKR</option>
+        <option value="INR">INR</option>
+    </select>
+</form>
+
+<canvas id="myPieChart" width="500" height="500"></canvas>
+
+<script>
+    function submitCurrencySign() {
+        document.getElementById('currencyForm').submit();
+    }
+
+    var ctx = document.getElementById("myPieChart").getContext("2d");
+
+    var myPieChart = new Chart(ctx, {
+        type: 'bar',
+        data: {
+            labels: @Html.Raw(Json.Serialize(Model.Select(e => e.ExpenseType))),
+            datasets: [{
+                label: 'Top 5 Expenses By Price',
+                data: @Html.Raw(Json.Serialize(Model.Select(e => e.Amount))),
+                backgroundColor: '#003f5c',
+                borderColor: '#7a5195',
+                borderWidth: 1
+            }]
+        },
+        options: {
+            responsive: false
+        }
+    });
+</script>
+

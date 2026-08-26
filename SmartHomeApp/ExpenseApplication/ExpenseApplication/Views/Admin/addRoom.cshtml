@@ -1,0 +1,31 @@
+﻿<script src="~/lib/jquery/dist/jquery.js"></script>
+<script src="~/js/master.js"></script>
+
+
+@model RoomListModelView
+
+
+@{
+    var expenseApprove = TempData["UpdateAndEdit"]?.ToString();
+}
+
+
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+
+<button class="btn btn-light border mb-2" onclick="location.href='@Url.Action("Index", "Home")'">Back</button>
+
+
+<div class="container mt-4">
+    <h2 class="text-center">Add Rooms</h2>
+    <form asp-controller="Admin" asp-action="addRoom" method="post">
+        <div class="form-group mb-3">
+            <label asp-for="r_name" class="form-label"></label>
+            <input asp-for="r_name" class="form-control" />
+            <span asp-validation-for="r_name" class="text-danger"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100" >Add Room</button>
+    </form>
+</div>
